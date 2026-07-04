@@ -1,36 +1,100 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎬 CineMAX Frontend
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
+![CSS Modules](https://img.shields.io/badge/CSS_Modules-Styling-orange)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-Active-success)
 
-First, run the development server:
+Frontend application for **CineMAX**, a cinema ticket reservation platform built with **Next.js**, **TypeScript**, and **CSS Modules**. The application provides a modern and responsive user interface for browsing movies, checking schedules, selecting seats, and managing reservations.
+
+## 🚀 Features
+
+* User authentication and authorization
+* Movie catalog browsing
+* Cinema and showtime listings
+* Seat selection interface
+* Ticket reservation management
+* Responsive design
+* Integration with CineMAX Backend microservices
+
+## 🛠️ Tech Stack
+
+* **Next.js**
+* **TypeScript**
+* **CSS Modules**
+* **React**
+* **REST API Integration**
+
+## 📂 Project Structure
+
+```text
+src/
+├── app/
+├── components/
+├── services/
+├── types/
+├── utils/
+└── styles/
+```
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+* Node.js 20+
+* npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/SebasZMDev/CineMAX-Frontend.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd CineMAX-Frontend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The application will be available at:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Available Scripts
 
-## Learn More
+```bash
+npm run dev       # Start development server
+npm run build     # Create production build
+npm run start     # Run production server
+npm run lint      # Run ESLint
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🔗 Related Repositories
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* Backend: https://github.com/SebasZMDev/CineMAX-Backend
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## 👨‍💻 Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Developed by Sebas ZM.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📄 License
+
+This project is licensed under the MIT License.
